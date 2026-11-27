@@ -1,0 +1,36 @@
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-troque_root}
+      MYSQL_DATABASE: lab_atendimento
+      MYSQL_USER: lab_user
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-troque_esta_senha}
+    volumes: [dbdata:/var/lib/mysql]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      retries: 20
+  api:
+    build: .
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      APP_ENV: production
+      DATABASE_URL: mysql+pymysql://lab_user:${MYSQL_PASSWORD:-troque_esta_senha}@db:3306/lab_atendimento?charset=utf8mb4
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?defina JWT_SECRET_KEY no .env}
+      SEED_PASSWORD: ${SEED_PASSWORD:-Lab@2026!}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+      IGNORAR_EXPEDIENTE: ${IGNORAR_EXPEDIENTE:-false}
+    ports: ["5000:5000"]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u;u.urlopen('http://localhost:5000/saude/pronto')"]
+      interval: 10s
+  web:
+    build: ../frontend
+    depends_on: [api]
+    ports: ["8080:80"]
+    restart: unless-stopped
+volumes:
+  dbdata:
