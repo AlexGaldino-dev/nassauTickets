@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Arial, Helvetica, sans-serif">
+<title>Mockup — Login</title>
+<rect width="800" height="520" fill="#f4f6f8"/>
+<rect x="0" y="0" width="800" height="48" fill="#0b5cab"/>
+<text x="20" y="31" font-size="20" fill="#fff" font-weight="bold">nassauTickets · Laboratório de Análises Clínicas</text>
+<rect x="240" y="110" width="320" height="300" rx="10" fill="#fff" stroke="#c9d1d9"/><text x="400" y="155" font-size="26" fill="#222" text-anchor="middle" font-weight="bold">Entrar</text><text x="400" y="182" font-size="13" fill="#555" text-anchor="middle">Acesso restrito a atendentes e ao gestor.</text><text x="265" y="225" font-size="14" fill="#222" text-anchor="start">Login</text><rect x="265" y="233" width="270" height="36" rx="6" fill="#fff" stroke="#888"/><text x="265" y="295" font-size="14" fill="#222" text-anchor="start">Senha</text><rect x="265" y="303" width="270" height="36" rx="6" fill="#fff" stroke="#888"/><rect x="265" y="356" width="270" height="42" rx="8" fill="#0b5cab" stroke="#0b5cab" stroke-width="2"/><text x="400.0" y="382.0" font-size="16" text-anchor="middle" fill="#fff" font-weight="bold">Entrar</text>
+</svg>
