@@ -166,13 +166,14 @@ Há ainda documentos sobre LGPD, recuperação de desastres, concorrência e ace
 
 ## Membros
 
-
-| Nome                  | Matrícula | Papel         |
-| --------------------- | --------- | ------------- |
-| Alex Galdino da Silva | 01813252  | Scrum Master  |
-| Alan Vinicius         | 018166110 | Documentador  |
-| Davi Mutran           | 01809878  | Desenvolvedor |
-| Willams Matheus       | 01817019  | Testador      |
+| Nome              | Matrícula | Papel         |
+|-------------------|-----------|---------------|
+| Alex Galdino      | 01813252  | Scrum Master  |
+| Davi Mutran       | 01809878  | Desenvolvedor |
+| Willams Matheus   | 01817019  | Testador      |
+| Alan Vinicius     | 01866110  | Documentador  |
+| João Lucas        | 01808112  | Testador      |
+| Guilherme Barbosa | 01828660  | Desenvolvedor |
 
 ## Branches
 
